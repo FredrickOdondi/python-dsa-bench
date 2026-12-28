@@ -1,0 +1,5 @@
+# Only the build needs these: it runs every example in the data lessons.
+pandas==2.2.2
+numpy==2.5.5
+matplotlib==3.11.0
+scikit-learn==1.5.1

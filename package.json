@@ -1,0 +1,13 @@
+{
+  "name": "python-dsa-bench",
+  "version": "1.0.0",
+  "description": "Learn Python, algorithms and data science by watching real programs run on small machines.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "pages": "node build.mjs --pages",
+    "start": "PUBLIC_DIR=dist node server/server.mjs"
+  }
+}

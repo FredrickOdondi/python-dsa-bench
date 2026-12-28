@@ -1,0 +1,12 @@
+
+/* fold the lesson menu */
+#fold{display:none}
+@media (min-width:1181px){
+#fold{display:grid;place-items:center;width:44px;height:44px;margin-left:-10px;padding:0;border:0;border-radius:8px;background:none;color:var(--anatomy-text);cursor:pointer}
+#fold:hover{background:var(--panel);color:var(--anatomy-strong)}#fold:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+body.folded #fold .f-on{display:none}
+body.folded nav{display:none}body.folded #pick{display:block}
+body.folded .app{grid-template-columns:minmax(0,1.35fr) minmax(340px,1fr)}
+body.folded.wide .app{grid-template-columns:minmax(0,.85fr) minmax(0,1.5fr)}
+body.folded :is(#course,#warm,#project,#data){grid-column:1/-1;margin-inline:auto}
+}

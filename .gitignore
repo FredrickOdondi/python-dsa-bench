@@ -1,0 +1,13 @@
+# made by node build.mjs
+dist/
+index.html
+*-traces.json
+project-rigs.json
+
+# never commit
+.env
+deploy.env
+
+__pycache__/
+node_modules/
+.DS_Store

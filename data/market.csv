@@ -1,0 +1,153 @@
+date,stall,item,kilos,price
+2026-05-04,asha,mango,13,45
+2026-05-04,BEN,onion,6,KSh 80
+2026-05-04,Ben ,avocado,9,25
+2026-05-04,CHAO,mango,,KSh 50
+2026-05-04,Dina,tomato,9,KSh 60
+2026-05-05,Asha,mango,5,KSh 45
+2026-05-05,Ben,tomato,4,60
+2026-05-05, Ben,avocado,13,20
+2026-05-05,CHAO,onion,12,85
+2026-05-05,Dina,mango,21,KSh 50
+2026-05-05,dina,tomato,24,55
+2026-05-06,Asha,avocado,24,25
+2026-05-06,Asha ,onion,12,80
+2026-05-06,Ben,onion,6,80
+2026-05-06,CHAO,kale,15,30
+2026-05-06,Dina,avocado,20,25
+2026-05-06,DINA,onion,23,75
+2026-05-06,DINA,onion,23,75
+2026-05-07,Asha,mango,,KSh 45
+2026-05-07,asha,kale,20,25
+2026-05-07, Ben,onion,,KSh 85
+2026-05-07,Chao,avocado,19,25
+2026-05-07,Chao ,avocado,11,30
+2026-05-07,Dina,kale,24,KSh 25
+2026-05-08,Asha,tomato,22,60
+2026-05-08,Asha ,avocado,8,KSh 25
+2026-05-08,Ben,onion,14,KSh 85
+2026-05-08,Chao,kale,18,KSh 35
+2026-05-08,Dina,onion,24,85
+2026-05-09,Asha ,avocado,25,KSh 20
+2026-05-09,ben,tomato,11,KSh 60
+2026-05-09,chao,avocado,23,25
+2026-05-09,Chao ,kale,25,KSh 35
+2026-05-09,DINA,tomato,21,60
+2026-05-09,Dina,avocado,31,KSh 20
+2026-05-10,asha,kale,35,25
+2026-05-10,BEN,mango,37,40
+2026-05-10,ben,mango,26,KSh 40
+2026-05-10,Chao,tomato,23,60
+2026-05-10,dina,mango,27,45
+2026-05-10,Dina,tomato,33,65
+2026-05-11,Asha ,onion,18,80
+2026-05-11,Asha,mango,8,50
+2026-05-11,ben,onion,10,KSh 80
+2026-05-11,CHAO,kale,18,35
+2026-05-11,chao,tomato,17,60
+2026-05-11,Dina,onion,18,KSh 75
+2026-05-11, Dina,kale,34,30
+2026-05-12,Asha,mango,11,50
+2026-05-12, Asha,avocado,12,KSh 30
+2026-05-12,Ben,tomato,,60
+2026-05-12,Chao,mango,8,KSh 40
+2026-05-12,dina,onion,12,80
+2026-05-13,ASHA,avocado,19,20
+2026-05-13,Ben,onion,4,KSh 85
+2026-05-13,Ben ,avocado,15,25
+2026-05-13,CHAO,avocado,16,30
+2026-05-13,Chao,kale,16,KSh 30
+2026-05-13,Dina,tomato,21,KSh 55
+2026-05-14,asha,kale,18,30
+2026-05-14,asha,kale,18,30
+2026-05-14,Ben,tomato,12,60
+2026-05-14,CHAO,onion,11,85
+2026-05-14,Dina,avocado,8,25
+2026-05-15,asha,onion,22,80
+2026-05-15,Asha,tomato,17,55
+2026-05-15,Ben,avocado,10,30
+2026-05-15,Ben,kale,10,KSh 30
+2026-05-15,CHAO,mango,12,50
+2026-05-15,Dina ,kale,15,35
+2026-05-15,DINA,kale,22,30
+2026-05-16,Asha,avocado,25,20
+2026-05-16,BEN,onion,19,80
+2026-05-16,Chao,onion,21,85
+2026-05-16,dina,onion,28,85
+2026-05-17,Asha ,avocado,24,30
+2026-05-17,Ben,avocado,16,25
+2026-05-17,Chao,tomato,26,60
+2026-05-17,Dina ,mango,33,KSh 50
+2026-05-18,Asha,mango,25,50
+2026-05-18,Ben,avocado,11,KSh 20
+2026-05-18,Chao,tomato,12,KSh 60
+2026-05-18,Dina ,onion,16,80
+2026-05-19,ASHA,onion,14,80
+2026-05-19,Asha,mango,,45
+2026-05-19,Ben,tomato,17,65
+2026-05-19,CHAO,avocado,22,30
+2026-05-19,Chao,avocado,15,30
+2026-05-19, Dina,onion,12,85
+2026-05-20,Asha,onion,24,85
+2026-05-20,Ben,tomato,10,KSh 60
+2026-05-20,Ben,onion,13,KSh 85
+2026-05-20,Chao,onion,16,KSh 80
+2026-05-20,Chao,mango,11,40
+2026-05-20,DINA,tomato,22,55
+2026-05-20, Dina,avocado,21,20
+2026-05-21,ASHA,kale,,35
+2026-05-21,asha,avocado,,25
+2026-05-21,Ben,mango,17,45
+2026-05-21,chao,kale,,KSh 30
+2026-05-21,Chao,tomato,5,60
+2026-05-21,Chao,tomato,5,60
+2026-05-21,Dina,mango,19,40
+2026-05-22,asha,avocado,13,25
+2026-05-22,ben,tomato,6,60
+2026-05-22,Chao,mango,11,45
+2026-05-22,Dina ,onion,18,85
+2026-05-23,Asha ,onion,26,80
+2026-05-23,Ben ,kale,24,30
+2026-05-23,Chao,tomato,27,60
+2026-05-23, Chao,onion,,85
+2026-05-23, Dina,onion,34,80
+2026-05-24,Asha,mango,20,50
+2026-05-24, Ben,onion,17,80
+2026-05-24, Chao,onion,20,KSh 75
+2026-05-24,Dina,mango,40,KSh 45
+2026-05-25,asha,kale,19,35
+2026-05-25,Ben ,kale,15,30
+2026-05-25,Chao ,kale,14,KSh 30
+2026-05-25,Chao,kale,15,KSh 30
+2026-05-25,Dina,tomato,22,60
+2026-05-26,ASHA,tomato,20,60
+2026-05-26,BEN,onion,16,80
+2026-05-26, Ben,kale,8,35
+2026-05-26,Chao,tomato,16,KSh 60
+2026-05-26,dina,onion,21,85
+2026-05-27, Asha,onion,16,85
+2026-05-27,Ben,tomato,15,KSh 55
+2026-05-27,CHAO,kale,10,KSh 30
+2026-05-27,DINA,mango,24,50
+2026-05-28,ASHA,onion,19,80
+2026-05-28,ben,tomato,13,60
+2026-05-28, Chao,avocado,13,20
+2026-05-28,dina,onion,24,KSh 80
+2026-05-29,Asha,mango,12,KSh 45
+2026-05-29,asha,avocado,11,25
+2026-05-29, Ben,onion,9,80
+2026-05-29,Chao ,tomato,17,65
+2026-05-29,Dina,avocado,17,20
+2026-05-30,Asha,tomato,32,KSh 60
+2026-05-30,Asha,tomato,32,KSh 60
+2026-05-30,ASHA,tomato,22,60
+2026-05-30,ben,mango,,KSh 45
+2026-05-30,ben,mango,43,45
+2026-05-30,Chao,mango,17,KSh 40
+2026-05-30,dina,avocado,32,KSh 20
+2026-05-31,Asha,onion,34,KSh 80
+2026-05-31, Ben,avocado,,KSh 20
+2026-05-31,Ben,mango,37,45
+2026-05-31,Chao ,mango,18,KSh 40
+2026-05-31,dina,mango,27,50
+2026-05-31, Dina,onion,26,80

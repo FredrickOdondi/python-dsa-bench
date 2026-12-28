@@ -1,0 +1,16 @@
+# The app sits behind an HTTPS proxy, which reaches it as dsa-bench:8080 on a shared Docker network.
+#   PROXY_NETWORK=my_proxy_network docker compose up -d --build
+name: dsa-bench
+services:
+  app:
+    build: .
+    image: dsa-bench
+    container_name: dsa-bench
+    restart: unless-stopped
+    env_file: .env
+    expose: ["8080"]
+    networks: [proxy]
+networks:
+  proxy:
+    external: true
+    name: ${PROXY_NETWORK:?set PROXY_NETWORK to the network your HTTPS proxy is on}
